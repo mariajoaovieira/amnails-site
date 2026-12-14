@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Política de Privacidade</title>
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500&family=Pinyon+Script&display=swap">
+<style>
+:root{--bg:oklch(96.6% .012 30);--paper:oklch(99.2% .004 35);--ink:oklch(31% .075 43);--ink-soft:oklch(49% .045 40);--rose:oklch(66% .085 39);--band:oklch(90.5% .035 36);--line:oklch(85% .03 40);
+--f-display:"Playfair Display",Georgia,serif;--f-body:"Poppins","Avenir Next","Segoe UI",system-ui,sans-serif;--f-script:"Pinyon Script","Snell Roundhand",cursive;--ease:cubic-bezier(.22,.61,.36,1);color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.75 var(--f-body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1000px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:16px}
+header img{height:42px;width:auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+header img.txt{height:22px}
+@media (max-width:620px){header img{height:36px}header img.txt{height:14px}.back{font-size:.72rem;letter-spacing:.08em;min-height:44px}.eyebrow{font-size:.78rem;letter-spacing:.16em}.hero{padding-block:36px 28px}.doc{gap:36px}.btn{min-height:46px}}
+.back{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:inline-flex;gap:.5em;align-items:center}
+.back:hover{color:var(--rose)}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--rose)}
+.script{font-family:var(--f-script);color:var(--rose);font-size:1.15em}
+.hero{padding-block:56px 40px;display:grid;gap:18px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem)}
+.hero p.lead{max-width:36em;color:var(--ink-soft);font-size:1.05rem}
+.meta{font-size:.8rem;color:var(--ink-soft)}
+.btn{display:inline-flex;align-items:center;gap:.7em;padding:.95em 1.6em;border-radius:999px;font:500 .8rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);transition:background .3s,color .3s}
+.btn-solid{background:var(--ink);color:var(--paper)}.btn-solid:hover{background:var(--rose);border-color:var(--rose)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+footer{border-top:1px solid var(--line);margin-top:80px;padding-block:32px 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:.8rem;color:var(--ink-soft)}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding:0}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+.rise{animation:rise .9s var(--ease) both}@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;align-items:start}
+.toc{position:sticky;top:24px;display:grid;gap:2px;font-size:.84rem;border-left:1px solid var(--line)}
+.toc a{text-decoration:none;color:var(--ink-soft);padding:6px 0 6px 16px;border-left:2px solid transparent;margin-left:-1px}
+.toc a:hover{color:var(--ink);border-left-color:var(--rose)}
+.doc{display:grid;gap:44px;min-width:0}
+.doc section{display:grid;gap:12px;scroll-margin-top:24px}
+.doc h2{font-size:clamp(1.5rem,3vw,2rem);display:flex;gap:14px;align-items:baseline}
+.doc h2 span{font:500 .72rem var(--f-body);letter-spacing:.16em;color:var(--rose)}
+.doc p,.doc li{color:var(--ink-soft);max-width:44em}
+.doc ul{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.doc strong{color:var(--ink);font-weight:500}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px 24px;display:grid;gap:4px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.9rem}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rose)}
+td{color:var(--ink-soft)}
+.rights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rights div{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.rights b{display:block;font-family:var(--f-display);font-weight:400;font-size:1.15rem;color:var(--ink)}
+.rights span{font-size:.86rem;color:var(--ink-soft)}
+@media (max-width:820px){.layout{grid-template-columns:1fr}.toc{display:none}.rights{grid-template-columns:1fr}}
+</style></head><body><header><div class="wrap"><a class="brand" href="index.html" aria-label="Ana Marques, início"><img src="img/logo-preto-mono.png" alt=""><img class="txt" src="img/logo-preto-texto.png" alt="Ana Marques Nail Designer &amp; Academy"></a><a class="back" href="index.html">← Voltar ao site</a></div></header>
+<main class="wrap">
+<section class="hero rise">
+  <p class="eyebrow">Ana Marques · Nail Designer &amp; Academy</p>
+  <h1>Política de <span class="script">privacidade</span></h1>
+  <p class="lead">Cuidamos dos teus dados com a mesma atenção com que cuidamos das tuas mãos. Aqui explicamos que dados recolhemos, porquê e quais são os teus direitos.</p>
+  <p class="meta">Última atualização: 28 de outubro de 2026</p>
+</section>
+<div class="layout"><nav class="toc" aria-label="Índice"><a href="#responsavel">Quem é responsável pelos dados</a><a href="#dados">Que dados recolhemos</a><a href="#finalidades">Para que usamos os dados</a><a href="#partilha">Com quem partilhamos</a><a href="#conservacao">Durante quanto tempo</a><a href="#seguranca">Segurança</a><a href="#direitos">Os teus direitos</a><a href="#cookies">Cookies</a><a href="#alteracoes">Alterações a esta política</a></nav><div class="doc"><section id="responsavel"><h2><span>01</span>Quem é responsável pelos dados</h2><p>O responsável pelo tratamento dos teus dados pessoais é:</p>
+<div class="box"><strong>Ana Marques · AM Nails (Ana Marques Nail Stylist)</strong><span>Rua de Valença, n.º 3, 4900-449 Viana do Castelo</span><span>+351 963 066 743 (rede móvel nacional) · geral@amnails.pt</span></div></section><section id="dados"><h2><span>02</span>Que dados recolhemos</h2><p>Recolhemos apenas os dados necessários para te atender:</p>
+<ul><li><strong>Identificação:</strong> nome e apelido e, quando relevante, data de nascimento.</li>
+<li><strong>Contacto:</strong> número de telefone, email e morada, quando necessária.</li>
+<li><strong>Serviços e pagamentos:</strong> serviços, tratamentos ou produtos adquiridos, histórico de marcações e forma de pagamento (dinheiro ou MB WAY).</li>
+<li><strong>Informação que nos envias:</strong> por exemplo, fotografias das tuas unhas enviadas para aconselhamento antes da marcação.</li>
+<li><strong>Formações:</strong> dados de inscrição e frequência das formandas da Academy.</li></ul>
+<p>Este site não tem formulários próprios nem cria contas de utilizador.</p></section><section id="finalidades"><h2><span>03</span>Para que usamos os dados</h2><div class="tbl"><table><thead><tr><th>Finalidade</th><th>Fundamento legal</th></tr></thead><tbody>
+<tr><td>Gerir marcações, confirmações, reagendamentos e lembretes</td><td>Execução de contrato / diligências pré-contratuais</td></tr>
+<tr><td>Prestar os serviços e aplicar a política de agendamento</td><td>Execução de contrato</td></tr>
+<tr><td>Venda e entrega de produtos</td><td>Execução de contrato</td></tr>
+<tr><td>Inscrições e certificados das formações</td><td>Execução de contrato</td></tr>
+<tr><td>Faturação e contabilidade</td><td>Cumprimento de obrigações legais</td></tr>
+<tr><td>Gestão da relação com clientes e funcionamento do negócio</td><td>Interesse legítimo</td></tr>
+<tr><td>Partilhar fotografias de trabalhos nas redes sociais</td><td>Consentimento (as fotografias só são publicadas com a tua autorização)</td></tr>
+</tbody></table></div></section><section id="partilha"><h2><span>04</span>Com quem partilhamos</h2><p>Não vendemos os teus dados. Só os partilhamos quando é necessário para prestar o serviço ou quando a lei o exige:</p>
+<ul><li><strong>Plataforma de marcações</strong> (Zappy Software), quando agendas online.</li>
+<li><strong>WhatsApp, Instagram e Facebook</strong>, quando nos contactas por esses canais, de acordo com as políticas desses serviços.</li>
+<li><strong>Contabilidade e entidades públicas</strong>, como a Autoridade Tributária, quando a lei obriga.</li></ul>
+<p>Os teus dados não são transferidos para fora do Espaço Económico Europeu, exceto quando os serviços de terceiros acima indicados o façam ao abrigo das suas próprias garantias legais.</p></section><section id="conservacao"><h2><span>05</span>Durante quanto tempo</h2><p>Guardamos os dados apenas durante o tempo necessário às finalidades indicadas. Os dados de faturação são guardados durante o prazo exigido pela lei fiscal. Os dados de marcações e contacto são apagados quando deixam de ser necessários ou quando o pedires, salvo obrigação legal em contrário.</p></section><section id="seguranca"><h2><span>06</span>Segurança</h2><p>Temos medidas adequadas para evitar a perda, o uso indevido, o acesso não autorizado, a alteração ou a divulgação dos teus dados. O acesso está limitado a quem precisa deles para te atender.</p></section><section id="direitos"><h2><span>07</span>Os teus direitos</h2><p>Ao abrigo do Regulamento Geral sobre a Proteção de Dados (RGPD), podes a qualquer momento:</p>
+<div class="rights"><div><b>Acesso</b><span>Saber que dados temos sobre ti.</span></div><div><b>Retificação</b><span>Corrigir dados incorretos ou incompletos.</span></div><div><b>Apagamento</b><span>Pedir que os teus dados sejam eliminados.</span></div><div><b>Oposição</b><span>Opor-te a determinado tratamento.</span></div><div><b>Limitação</b><span>Pedir que o tratamento seja limitado.</span></div><div><b>Portabilidade</b><span>Receber os teus dados ou enviá-los a outra entidade.</span></div><div><b>Retirar consentimento</b><span>Sem afetar o tratamento já feito.</span></div><div><b>Reclamação</b><span>Junto da CNPD (cnpd.pt) ou no Livro de Reclamações.</span></div></div>
+<p>Para exercer qualquer direito, contacta-nos por email para <strong>geral@amnails.pt</strong> ou pelo telefone <strong>+351 963 066 743</strong>.</p></section><section id="cookies"><h2><span>08</span>Cookies</h2><p>Este site não usa cookies próprios de publicidade nem de análise. Para mostrar o tipo de letra, o site carrega fontes do Google Fonts, o que faz com que o teu navegador comunique o endereço IP à Google. As ligações para a plataforma de marcações, Instagram, Facebook, WhatsApp e Google Maps abrem sites externos, que têm as suas próprias políticas de privacidade e de cookies.</p></section><section id="alteracoes"><h2><span>09</span>Alterações a esta política</h2><p>Esta política pode ser atualizada. Qualquer alteração é publicada nesta página, com a data da última atualização.</p></section></div></div>
+</main>
+<footer><div class="wrap"><ul><li><a href="index.html#servicos">Preços</a></li><li><a href="politica-privacidade.html">Política de privacidade</a></li><li><a href="politica-agendamento.html">Política de agendamento</a></li><li><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener">Livro de reclamações</a></li></ul><span>© 2026 Ana Marques</span></div></footer></body></html>

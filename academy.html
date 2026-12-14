@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<title>Ana Marques Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500&family=Pinyon+Script&display=swap">
+<style>
+:root{--bg:oklch(96.6% .012 30);--paper:oklch(99.2% .004 35);--ink:oklch(31% .075 43);--ink-soft:oklch(49% .045 40);--rose:oklch(66% .085 39);--band:oklch(90.5% .035 36);--line:oklch(85% .03 40);
+--f-display:"Playfair Display",Georgia,serif;--f-body:"Poppins","Avenir Next","Segoe UI",system-ui,sans-serif;--f-script:"Pinyon Script","Snell Roundhand",cursive;--ease:cubic-bezier(.22,.61,.36,1);color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.75 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50}
+header.top::before{content:"";position:absolute;inset:0;background:color-mix(in oklch,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);opacity:0;transition:opacity .4s var(--ease);pointer-events:none}
+header.top.scrolled::before{opacity:1}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:59;background:var(--bg)}
+header .wrap{position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:14px}
+nav.main ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;font-weight:400;position:relative;padding-block:6px}
+nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--rose);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+nav.main a:hover::after,nav.main a[aria-current]::after{transform:scaleX(1);transform-origin:left}
+nav.main a[aria-current]{color:var(--rose)}
+.nav-extra{display:none}
+@media (min-width:981px){nav.main a span{display:none}}
+.top .btn{padding:.8em 1.3em;font-size:.74rem}
+.menu-btn{display:none;background:var(--paper);border:1px solid var(--line);border-radius:999px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+.menu-btn span{display:block;width:18px;height:1px;background:currentColor;margin:5px auto;transition:transform .3s var(--ease)}
+@media (max-width:980px){
+  nav.main{position:fixed;inset:0;height:100dvh;background:var(--bg);display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;gap:28px;z-index:1;overflow-y:auto;
+    padding:calc(env(safe-area-inset-top,0px) + 96px) max(24px,env(safe-area-inset-right,0px)) calc(28px + env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px));
+    opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .4s var(--ease),transform .5s var(--ease),visibility 0s linear .5s}
+  nav.main.open{opacity:1;visibility:visible;transform:none;transition:opacity .4s var(--ease),transform .5s var(--ease),visibility 0s}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main a{display:flex;justify-content:space-between;align-items:center;font-family:var(--f-display);font-size:clamp(1.7rem,7.5vw,2.2rem);line-height:1.2;text-transform:none;letter-spacing:0;padding-block:14px}
+  nav.main a::after{display:none}
+  nav.main a span{font:400 1rem var(--f-body);color:var(--rose)}
+  .nav-extra{display:grid;gap:16px}
+  .top nav.main .nav-extra .btn{display:flex;justify-content:center;padding:1.15em 1.6em;font:500 .8rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase}
+  .nav-extra p{font-size:.85rem;color:var(--ink-soft);text-align:center}
+  .menu-btn,.brand{position:relative;z-index:2}
+  .menu-btn{display:block}
+  .top > .wrap > .btn{display:none}
+  header img.txt{display:none}
+  .menu-btn[aria-expanded="true"] span:first-child{transform:translateY(3px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"] span:last-child{transform:translateY(-3px) rotate(-45deg)}
+}
+header img{height:42px;width:auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+header img.txt{height:22px}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--rose)}
+.script{font-family:var(--f-script);color:var(--rose);font-size:1.15em;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:.7em;padding:.95em 1.6em;border-radius:999px;font:500 .8rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);transition:background .3s,color .3s}
+.btn-solid{background:var(--ink);color:var(--paper)}.btn-solid:hover{background:var(--rose);border-color:var(--rose)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.sec{padding-block:clamp(56px,8vw,96px) 0}
+.sec h2{font-size:clamp(2rem,4.6vw,3.2rem);margin-bottom:24px}
+footer{border-top:1px solid var(--line);padding-block:40px calc(40px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer img{height:56px;width:auto}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px;margin:0;padding:0;font-size:.8rem}
+footer a{text-decoration:none;color:var(--ink-soft)}footer a:hover{color:var(--ink)}
+footer small{font-size:.78rem;color:var(--ink-soft)}
+.contact{padding-block:clamp(80px,11vw,140px)}
+.contact .big{font-family:var(--f-display);font-size:clamp(4.5rem,15vw,12rem);line-height:.85;letter-spacing:-.03em;margin-top:10px}
+.contact .big em{font-style:italic;background:linear-gradient(110deg,oklch(62% .09 38) 0%,oklch(84% .06 45) 35%,oklch(91% .035 50) 50%,oklch(72% .08 40) 70%,oklch(60% .09 36) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.c-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:clamp(40px,6vw,70px)}
+.card{background:var(--paper);border-radius:26px;padding:30px;display:grid;gap:14px;align-content:start;border:1px solid var(--line);min-width:0}
+.card h3{font-family:var(--f-body);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:500}
+.card .v{font-family:var(--f-display);font-size:1.4rem;line-height:1.3;overflow-wrap:anywhere}
+.card .row{margin-top:6px;gap:10px}
+.chip-btn{all:unset;cursor:pointer;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;padding:.6em 1.1em;border:1px solid var(--line);border-radius:999px;transition:border-color .3s}
+.chip-btn:hover{border-color:var(--ink)}
+.chip-btn:focus-visible{outline:2px solid var(--rose)}
+.card.book{background:var(--band);border-color:transparent}
+.card.book .v{font-size:1.9rem}
+.card.book p{opacity:.8;font-size:.92rem}
+.card.book .btn{justify-self:start}
+.socials{display:flex;gap:12px}
+.socials a{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .3s,color .3s}
+.socials a:hover{background:var(--ink);color:var(--bg)}
+.socials svg{width:18px;height:18px}
+.small-note{font-size:.8rem;color:var(--ink-soft)}
+@media (max-width:900px){.c-grid{grid-template-columns:1fr}}
+@media (max-width:620px){.eyebrow{font-size:.78rem;letter-spacing:.16em}.btn{min-height:46px}.chip-btn{min-height:44px;display:inline-flex;align-items:center}.sec{padding-top:56px}.contact{padding-block:72px}.card{padding:24px}footer{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}header img{height:36px}.hero{padding-top:36px}.course .body{padding:22px}.course .foot .btn{width:100%;justify-content:center}.soon{border-radius:26px}.soon .btn{justify-content:center}}
+.rise{animation:rise .9s var(--ease) both}@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.hero{padding-block:56px 8px;display:grid;gap:18px;max-width:820px}
+.hero h1{font-size:clamp(2.8rem,7vw,5rem);line-height:1}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero .lead{color:var(--ink-soft);font-size:1.05rem;max-width:40em}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.facts span{display:inline-flex;gap:8px;align-items:baseline;padding:.55em 1.1em;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:.85rem}
+.facts b{font-family:var(--f-display);font-weight:500;font-size:1.05rem}
+.groups{position:sticky;top:calc(env(safe-area-inset-top,0px) + 74px);z-index:20;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:min(100%,640px);margin:clamp(32px,5vw,56px) auto 0;padding:6px;background:color-mix(in oklch,var(--band) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid color-mix(in oklch,var(--rose) 45%,transparent);border-radius:999px;box-shadow:0 18px 36px -20px oklch(35% .08 40 / .45)}
+.groups a{text-decoration:none;text-align:center;font-family:var(--f-body);font-weight:500;font-size:clamp(.92rem,1.6vw,1.05rem);padding:.75em .6em;border-radius:999px;transition:background .3s,color .3s,box-shadow .3s;white-space:nowrap}
+.groups a.on{box-shadow:0 8px 18px -8px oklch(30% .08 40 / .6)}
+.groups a:hover{background:var(--paper)}
+.groups a.on{background:var(--ink);color:var(--paper)}
+.groups small{display:none}
+.group{padding-top:clamp(48px,7vw,80px);scroll-margin-top:150px}
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.ghead h2{font-size:clamp(2rem,4.6vw,3.2rem);margin:0}
+.ghead p{color:var(--ink-soft);max-width:34em}
+.courses{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.course{flex:0 1 calc((100% - 40px)/3);min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.course:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px oklch(35% .08 40 / .45)}
+.course .ph{aspect-ratio:4/3;overflow:hidden;position:relative;background:var(--band)}
+.course .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.course:hover .ph img{transform:scale(1.04)}
+.course .tag{position:absolute;left:16px;top:16px;background:var(--paper);border-radius:999px;padding:.4em .9em;font-size:.78rem;font-weight:500;display:inline-flex;gap:8px;align-items:center}
+.course .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:oklch(70% .12 145)}
+.course .body{padding:26px;display:flex;flex-direction:column;gap:14px;flex:1}
+.course h3{font-size:clamp(1.5rem,2.4vw,1.9rem)}
+.course p{color:var(--ink-soft);font-size:.94rem;flex:1}
+.course .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}
+.price b{display:block;font-family:var(--f-display);font-weight:400;font-size:1.8rem;line-height:1;font-variant-numeric:tabular-nums}
+.price small{display:block;font-size:.8rem;color:var(--ink-soft);margin-top:6px}
+.soon{background:var(--band);border-radius:32px;padding:clamp(28px,5vw,52px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.soon .badge{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border-radius:999px;padding:.45em 1em;font-size:.82rem;font-weight:500;justify-self:start}
+.soon .badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose)}
+.soon h3{font-size:clamp(1.8rem,4vw,2.6rem);margin-top:14px}
+.soon p{color:var(--ink-soft);max-width:36em;margin-top:8px}
+@media (max-width:980px){.course{flex-basis:calc((100% - 20px)/2)}}
+@media (max-width:760px){.soon{grid-template-columns:1fr}}
+@media (max-width:620px){.course{flex-basis:100%}.groups{top:calc(env(safe-area-inset-top,0px) + 70px);gap:4px;padding:5px}.groups a{font-size:1rem;padding:.7em .3em}.groups small{display:none}}
+</style></head><body><header class="top" id="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Ana Marques, início"><img src="img/logo-preto-mono.png" alt=""><img class="txt" src="img/logo-preto-texto.png" alt="Ana Marques Nail Designer &amp; Academy"></a>
+  <nav class="main" id="nav" aria-label="Principal">
+    <ul>
+      <li><a href="index.html#servicos">Serviços <span aria-hidden="true">→</span></a></li>
+      <li><a href="index.html#galeria">Galeria <span aria-hidden="true">→</span></a></li>
+      <li><a href="index.html#sobre">Sobre <span aria-hidden="true">→</span></a></li>
+      <li><a href="index.html#percurso">Percurso <span aria-hidden="true">→</span></a></li>
+      <li><a href="academy.html" aria-current="page">Academy <span aria-hidden="true">→</span></a></li>
+      <li><a href="index.html#contactos">Contactos <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="nav-extra">
+      <a class="btn btn-solid" href="https://zappysoftware.com/m/amnailspt" target="_blank" rel="noopener">Agendar o meu momento →</a>
+      <p>+351 963 066 743 · @amnails.pt</p>
+    </div>
+  </nav>
+  <a class="btn btn-solid" href="https://zappysoftware.com/m/amnailspt" target="_blank" rel="noopener">Agendar →</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</div></header>
+<main class="wrap">
+<section class="hero rise">
+  <p class="eyebrow">Ana Marques Academy · Viana do Castelo</p>
+  <h1>Da paixão à tua <em>profissão.</em></h1>
+  <p class="lead">O conhecimento também se partilha. Escolhe a formação certa para ti, quer estejas a começar do zero ou queiras aperfeiçoar a tua técnica.</p>
+</section>
+<nav class="groups" aria-label="Tipos de formação"><a href="#presenciais" class="on">Presenciais<small>5</small></a><a href="#online">Online</a><a href="#mentoria">Mentoria</a></nav>
+
+<section class="group" id="presenciais">
+  <div class="ghead"><h2>Formações <span class="script">presenciais</span></h2><p>Na Academia Ana Marques, em Viana do Castelo, com prática em turma reduzida e kit de material incluído.</p></div>
+  <div class="courses"><article class="course">
+  <div class="ph"><img src="img/f-inicial-card.webp" alt="Formanda a praticar aplicação de gel numa mão de treino" loading="eager"><span class="tag">Vagas abertas</span></div>
+  <div class="body"><h3>Formação Inicial de Nail Designer</h3><p>Dá o primeiro passo na tua carreira como Nail Designer. Uma formação completa que combina conhecimentos teóricos e práticos, proporcionando-te as bases essenciais para iniciares a tua atividade profissional com segurança, confiança e autonomia.</p>
+  <div class="foot"><div class="price"><b>790 €</b><small>Pagamento faseado disponível</small></div><a class="btn btn-solid" href="formacao-inicial.html">Ver mais informações →</a></div></div>
+</article><article class="course">
+  <div class="ph"><img src="img/f-metodos.webp" alt="Aplicação de gel com pincel numa unha natural" loading="eager"></div>
+  <div class="body"><h3>Métodos Inteligentes</h3><p>Otimiza o teu tempo de trabalho em mesa através de duas técnicas: extensão com moldes russos e aplicação de gel sem limagem. Aprende a simplificar procedimentos, aumentar a produtividade e melhorar a rentabilidade dos teus serviços, sem comprometer a qualidade dos resultados.</p>
+  <div class="foot"><div class="price"><b>149 €</b><small>Pagamento faseado disponível</small></div><a class="btn btn-solid" href="metodos-inteligentes.html">Ver mais informações →</a></div></div>
+</article><article class="course">
+  <div class="ph"><img src="img/serv-verniz.webp" alt="Unhas em branco leitoso" loading="lazy" style="object-position:50% 100%"></div>
+  <div class="body"><h3>Manicure Combinada: Cutícula Perfeita</h3><p>Eleva a qualidade dos teus serviços através do aperfeiçoamento da técnica de manicure combinada. Aprende a trabalhar a zona da cutícula com precisão e segurança, conseguindo acabamentos mais limpos, delicados e profissionais.</p>
+  <div class="foot"><div class="price"><b>129 €</b><small>Pagamento faseado disponível</small></div><a class="btn btn-solid" href="manicure-combinada.html">Ver mais informações →</a></div></div>
+</article><article class="course">
+  <div class="ph"><img src="img/f-softgel.webp" alt="Unhas amendoadas com tips de soft gel transparentes" loading="lazy"></div>
+  <div class="body"><h3>Soft Gel</h3><p>Descobre uma técnica de extensão de unhas prática, rápida e eficiente. Aprende a selecionar, adaptar e aplicar tips de Soft Gel, conseguindo extensões harmoniosas, resistentes e com um acabamento natural, enquanto otimizas o teu tempo de trabalho.</p>
+  <div class="foot"><div class="price"><b>129 €</b><small>Pagamento faseado disponível</small></div><a class="btn btn-solid" href="soft-gel.html">Ver mais informações →</a></div></div>
+</article><article class="course">
+  <div class="ph"><img src="img/f-formatos-card.webp" alt="Unhas vermelhas longas em formatos bailarina e bicudo" loading="lazy"></div>
+  <div class="body"><h3>Formatos de Salão</h3><p>Aperfeiçoa a construção, a arquitetura e a limagem dos formatos mais utilizados em salão. Desenvolve a tua precisão técnica e aprende a identificar e corrigir imperfeições, conseguindo unhas mais equilibradas, resistentes e visualmente harmoniosas.</p>
+  <div class="foot"><div class="price"><b>149 €</b><small>Pagamento faseado disponível</small></div><a class="btn btn-solid" href="formatos-salao.html">Ver mais informações →</a></div></div>
+</article></div>
+</section>
+
+<section class="group" id="online">
+  <div class="ghead"><h2>Formações <span class="script">online</span></h2></div>
+  <div class="soon"><div><span class="badge">Brevemente disponível</span><h3>Aprende ao teu ritmo, onde estiveres.</h3><p>As formações online estão a ser preparadas. Deixa o teu contacto e és das primeiras a saber quando abrirem.</p></div>
+<a class="btn btn-line" href="https://wa.me/351963066743?text=Ol%C3%A1%20Ana%21%20Quero%20ser%20avisada%20quando%20as%20forma%C3%A7%C3%B5es%20online%20estiverem%20dispon%C3%ADveis." target="_blank" rel="noopener">Quero ser avisada →</a></div>
+</section>
+
+<section class="group" id="mentoria">
+  <div class="ghead"><h2><span class="script">Mentoria</span></h2></div>
+  <div class="courses"><article class="course">
+  <div class="ph"><img src="img/ana-retrato.webp" alt="Ana Marques, mentora" loading="lazy" style="object-position:50% 25%"></div>
+  <div class="body"><h3>Mentoria Individual de Gestão de Negócio</h3><p>Transforma o teu talento num negócio organizado, sustentável e rentável. Durante três meses, beneficia de um acompanhamento individual e personalizado, com estratégias de gestão, precificação, organização e crescimento, adaptadas à realidade do teu negócio e aos teus objetivos profissionais.</p>
+  <div class="foot"><div class="price"><b>597 €</b><small>3 meses · 6 sessões online</small></div><a class="btn btn-solid" href="mentoria.html">Saber mais →</a></div></div>
+</article></div>
+</section>
+</main>
+<script>
+{
+const links=[...document.querySelectorAll('.groups a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.group').forEach(s=>io.observe(s));
+}
+</script>
+<section class="contact" id="contactos">
+  <div class="wrap">
+    <p class="eyebrow">Contactos</p>
+    <p class="big">até <em>já.</em></p>
+    <div class="c-grid">
+      <div class="card">
+        <h3>Encontra-nos</h3>
+        <p class="v">Rua de Valença, n.º 3<br>Viana do Castelo</p>
+        <div class="row"><a class="chip-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ana+Marques+Nail+Stylist+Rua+de+Valen%C3%A7a+3+Viana+do+Castelo" target="_blank" rel="noopener">Como chegar →</a></div>
+      </div>
+      <div class="card">
+        <h3>Fala connosco</h3>
+        <p class="v"><span id="tel">+351 963 066 743</span><br><span id="mail">geral@amnails.pt</span></p>
+        <div class="row">
+          <a class="chip-btn" href="https://wa.me/351963066743" target="_blank" rel="noopener">WhatsApp</a>
+          <button class="chip-btn" data-copy="+351963066743" type="button">Copiar número</button>
+          <button class="chip-btn" data-copy="geral@amnails.pt" type="button">Copiar email</button>
+        </div>
+        <p class="small-note">Chamada para a rede móvel nacional.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/amnails.pt/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/AnaMarquesNailStylist" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
+        </div>
+      </div>
+      <div class="card book">
+        <h3>Marcações</h3>
+        <p class="v">Um momento só teu</p>
+        <p>Escolhe o dia e a hora que te dão mais jeito.</p>
+        <a class="btn btn-solid" href="https://zappysoftware.com/m/amnailspt" target="_blank" rel="noopener">Agendar o meu momento →</a>
+        <a class="small-note" href="politica-agendamento.html">Lê a política de agendamento →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">
+  <img src="img/logo-preto.png" alt="Ana Marques Nail Designer &amp; Academy" loading="lazy">
+  <ul><li><a href="index.html#servicos">Preços</a></li><li><a href="politica-privacidade.html">Política de privacidade</a></li><li><a href="politica-agendamento.html">Política de agendamento</a></li><li><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener">Livro de reclamações</a></li></ul>
+  <small>© 2026 Ana Marques</small>
+</div></footer>
+<script>
+{
+const nav=document.getElementById('nav'),mb=document.getElementById('menuBtn'),hdr=document.getElementById('top');
+const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');document.documentElement.style.overflow=o?'hidden':''};
+mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+matchMedia('(min-width:981px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.copy,lbl=b.textContent;const el=document.getElementById(v.includes('@')?'mail':'tel');
+  const sel=()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)};
+  const done=()=>{b.textContent='Copiado';setTimeout(()=>b.textContent=lbl,1600)};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(v).then(done).catch(sel);else sel()}));
+const onScroll=()=>hdr.classList.toggle('scrolled',scrollY>20);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+</body></html>
